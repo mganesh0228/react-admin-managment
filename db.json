@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15",
+      "price": 999,
+      "stock": 4,
+      "category": "Phones",
+      "image": "https://via.placeholder.com/400x300?text=iPhone+15"
+    },
+    {
+      "id": 2,
+      "name": "MacBook Air",
+      "price": 1299,
+      "stock": 0,
+      "category": "Laptops",
+      "image": "https://via.placeholder.com/400x300?text=MacBook+Air"
+    },
+    {
+      "id": 3,
+      "name": "Samsung Galaxy S23",
+      "price": 899,
+      "stock": 6,
+      "category": "Phones",
+      "image": "https://via.placeholder.com/400x300?text=Galaxy+S23"
+    },
+    {
+      "id": 4,
+      "name": "iPad Pro",
+      "price": 1199,
+      "stock": 8,
+      "category": "Tablets",
+      "image": "https://via.placeholder.com/400x300?text=iPad+Pro"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "IN5mxfuU9JaCOmaNJR6mYQpSXLm2",
+      "products": [
+        {
+          "productId": 1,
+          "qty": 1,
+          "price": 999
+        },
+        {
+          "productId": 3,
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "address": {
+        "line1": "2",
+        "city": "3"
+      },
+      "total": 1898,
+      "status": "On Process",
+      "createdAt": "2025-10-29T16:21:13.868Z",
+      "id": 1
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "uid": "admin-demo",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin",
+      "addresses": [],
+      "wishlist": [],
+      "cart": []
+    },
+    {
+      "uid": "rsGUO1ngC9dmC6sMY0Ba2cBTTGh2",
+      "name": "ganesh muruganantham",
+      "email": "mganesh0228@gmail.com",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocJVpl7tyNCt7EUUWZN9zIFbYuemwuEWq7g8bZMzi6IxzJTmj9xv=s96-c",
+      "role": "user",
+      "addresses": [],
+      "wishlist": [],
+      "cart": [],
+      "id": 2
+    },
+    {
+      "uid": "IN5mxfuU9JaCOmaNJR6mYQpSXLm2",
+      "name": "GANESH MURUGANANTHAM",
+      "email": "tn68mgvlogzyt@gmail.com",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocI_FiLhVHJWQUEHNs4IL1RDvNFQKgwHSdgSEGvNpzfct3Hk5Bb5=s96-c",
+      "role": "user",
+      "addresses": [],
+      "wishlist": [],
+      "cart": [],
+      "id": 3
+    }
+  ]
+}
