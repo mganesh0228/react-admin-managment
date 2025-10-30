@@ -14,6 +14,9 @@ A full React + Firebase + Fake REST API project simulating a **Product Managemen
 
 ---
 
+Run backend server: npx node server.cjs
+Run frontend dev server: npm run dev
+
 ## ⚙️ Setup Instructions
 
 ### 1️⃣ Clone Repo
